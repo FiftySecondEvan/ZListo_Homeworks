@@ -1,0 +1,67 @@
+.video-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  margin: 8px 0;
+}
+.video-card {
+  display: flex;
+  gap: 12px;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  transition: background 0.15s, transform 0.15s;
+  cursor: pointer;
+}
+.video-card:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-1px);
+}
+.video-card-thumb-wrap {
+  position: relative;
+  flex-shrink: 0;
+  width: 160px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.video-card-thumb {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+.video-card-duration {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  font-size: 0.72rem;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+.video-card-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+}
+.video-card-title {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #fff;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.video-card-stats {
+  display: flex;
+  gap: 12px;
+  font-size: 0.78rem;
+  color: #aaa;
+}

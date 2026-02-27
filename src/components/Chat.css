@@ -775,6 +775,24 @@
   color: #6ee7b7;
 }
 
+/* JSON chip color override */
+.json-chip {
+  background: rgba(99, 102, 241, 0.12);
+  border-color: rgba(99, 102, 241, 0.28);
+}
+.json-chip .csv-chip-name {
+  color: #a5b4fc;
+}
+.json-chip .csv-chip-meta {
+  color: rgba(165, 180, 252, 0.6);
+}
+.json-chip .csv-chip-remove {
+  color: rgba(165, 180, 252, 0.5);
+}
+.json-chip .csv-chip-remove:hover {
+  color: #a5b4fc;
+}
+
 /* CSV badge on sent user messages */
 
 .msg-csv-badge {
